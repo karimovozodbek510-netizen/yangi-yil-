@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STROY MARKET | Yangi yil muborak!</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;min-height:100vh;padding:20px;
+ display:flex;align-items:center;justify-content:center;
+ font-family:Arial,sans-serif;color:white;text-align:center;
+ background:linear-gradient(135deg,#071b35,#07534c,#101c39);
+ overflow-x:hidden;
+}
+.card{
+ width:100%;max-width:720px;padding:35px 22px;
+ border:2px solid #e7c66d;border-radius:25px;
+ background:rgba(0,0,0,.38);
+ box-shadow:0 0 35px #e7c66d55;
+ position:relative;z-index:2;
+}
+.logo{
+ font-size:22px;letter-spacing:5px;
+ color:#ffd76d;font-weight:bold;
+}
+h1{
+ color:#ffdf8a;
+ font-size:clamp(30px,7vw,53px);
+ margin:20px 0;
+ text-shadow:0 0 15px #dba93d;
+}
+.tree{font-size:85px;animation:glow 2s infinite alternate}
+.subtitle{color:#ffe8a8;font-size:19px}
+p{font-size:18px;line-height:1.8}
+.products{
+ display:flex;justify-content:center;gap:12px;
+ flex-wrap:wrap;margin:25px 0;
+}
+.products span{
+ padding:12px;background:#ffffff16;
+ border:1px solid #ffffff44;border-radius:12px;
+}
+button{
+ background:linear-gradient(135deg,#ffdf80,#c58b28);
+ color:#172c27;border:0;padding:16px 30px;
+ border-radius:30px;font-size:17px;
+ font-weight:bold;cursor:pointer;
+ box-shadow:0 5px 20px #0005;
+}
+button:hover{transform:scale(1.05)}
+#message{display:none;margin-top:25px}
+.footer{color:#ffe2a0;font-size:14px;margin-top:25px}
+.snow{
+ position:fixed;top:-30px;pointer-events:none;
+ animation:fall linear infinite;z-index:1;
+}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+@keyframes glow{to{text-shadow:0 0 35px gold}}
+</style>
+</head>
+<body>
+
+<div class="card">
+ <div class="logo">STROY MARKET</div>
+
+ <div class="tree">🎄</div>
+
+ <h1>Yangi yil muborak!</h1>
+
+ <div class="subtitle">
+  Hurmatli STROY MARKET jamoasi!
+ </div>
+
+ <div class="products">
+  <span>🚿 Santexnika</span>
+  <span>🎨 Bo‘yoq mahsulotlari</span>
+  <span>🏠 Qurilish mollari</span>
+ </div>
+
+ <p>
+  Kirib kelayotgan Yangi yil barchamizga baxt,
+  omad va ulkan muvaffaqiyatlar olib kelsin!
+ </p>
+
+ <button onclick="openGift()">🎁 Tabrikni ochish</button>
+
+ <div id="message">
+  <h2 style="color:#ffdf8a">✨ Yangi yil tilaklari ✨</h2>
+
+  <p>
+   Aziz STROY MARKET jamoasi!
+   Sizlarni kirib kelayotgan Yangi yil bilan
+   chin qalbimizdan tabriklaymiz!
+  </p>
+
+  <p>
+   Yangi yilda savdo-sotiqlarimiz yanada rivojlanib,
+   xaridorlarimiz ko‘payib, daromadlarimiz ziyoda bo‘lsin.
+   Har bir boshlagan ishimizga rivoj va baraka yor bo‘lsin!
+  </p>
+
+  <p>
+   Barchangizga mustahkam sog‘liq, oilaviy baxt,
+   xonadonlaringizga tinchlik-xotirjamlik tilaymiz.
+   Yangi yil yangi imkoniyatlar, katta yutuqlar
+   va quvonchli kunlarga boy bo‘lsin!
+  </p>
+
+  <h1>🎉 Yangi yil muborak! 🎉</h1>
+  <div class="subtitle">STROY MARKET — rivoj va baraka sari!</div>
+ </div>
+
+ <div class="footer">
+  ❤️ Hurmat bilan, STROY MARKET jamoasi
+ </div>
+</div>
+
+<script>
+function openGift(){
+ document.getElementById("message").style.display="block";
+ document.querySelector("button").style.display="none";
+ for(let i=0;i<50;i++){
+  let s=document.createElement("div");
+  s.className="snow";
+  s.textContent=Math.random()>.5?"❄":"✨";
+  s.style.left=Math.random()*100+"vw";
+  s.style.animationDuration=(3+Math.random()*5)+"s";
+  s.style.fontSize=(12+Math.random()*18)+"px";
+  document.body.appendChild(s);
+ }
+}
+for(let i=0;i<35;i++){
+ let s=document.createElement("div");
+ s.className="snow";
+ s.textContent="❄";
+ s.style.left=Math.random()*100+"vw";
+ s.style.animationDuration=(4+Math.random()*6)+"s";
+ s.style.animationDelay=Math.random()*5+"s";
+ s.style.fontSize=(12+Math.random()*15)+"px";
+ document.body.appendChild(s);
+}
+</script>
+
+</body>
+</html>
