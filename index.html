@@ -170,6 +170,7 @@ button:hover{transform:scale(1.07)}
 
 <body>
 
+
 <div class="container">
 <div class="card">
 
@@ -179,68 +180,42 @@ button:hover{transform:scale(1.07)}
  <div class="tree">🎄</div>
 
  <h1>Yangi yil muborak!</h1>
-
- <div class="subtitle">
-  Hurmatli hamkasblar!
- </div>
-
- <p class="intro">
-  Sizlarni kirib kelayotgan Yangi yil bayrami
-  bilan chin qalbimizdan tabriklaymiz!
-  Yangi yil yangi orzular, yangi imkoniyatlar
-  va ulkan muvaffaqiyatlar olib kelsin!
- </p>
+ <div class="subtitle">Hurmatli hamkasblar!</div>
 
  <button id="gift" onclick="openGift()">
-  🎁 Bayram tabrigini ochish
+  🎁 Tabrikni ochish
  </button>
 
- <div id="message">
-
+ <div id="message" style="display:none">
   <div class="line"></div>
 
-  <h2 style="color:#f6dc9b;font-size:29px">
-   ✨ Yangi yil tilaklari ✨
-  </h2>
+  <h2 style="color:#f6dc9b">✨ Yangi yil tilaklari ✨</h2>
 
   <div class="message-text">
-   Aziz STROY MARKET jamoasi!
+   Aziz hamkasblar!
 
-   Kirib kelayotgan Yangi yil barchamiz uchun
-   omadli va barakali yil bo‘lsin!
+   Sizlarni kirib kelayotgan Yangi yil bilan
+   chin qalbimizdan tabriklayman!
 
-   Yangi yilda ishlarimiz rivoj topsin,
-   savdo-sotiqlarimiz yanada ziyoda bo‘lsin.
-   Har bir kunimiz quvonch, har bir mehnatimiz
-   esa muvaffaqiyat olib kelsin.
+   Yangi yil barchamizga omad, baxt va
+   ulkan muvaffaqiyatlar olib kelsin.
+   Ishlarimiz rivoj topsin, savdo-sotiqlarimiz
+   yanada ziyoda bo‘lsin.
 
-   Barchangizga mustahkam sog‘liq,
-   oilaviy baxt, xonadonlaringizga tinchlik,
-   fayz-u baraka tilaymiz.
+   Har bir xonadonga tinchlik, fayz-u baraka,
+   barchangizga mustahkam sog‘liq tilayman!
 
    Barcha ezgu niyatlaringiz amalga oshsin!
   </div>
 
-  <h1 style="font-size:36px">
-   🎉 Yangi yil muborak! 🎉
-  </h1>
+  <h1>🎉 Yangi yil muborak! 🎉</h1>
 
   <div class="signature">
    <div class="small">Hurmat bilan,</div>
-
    <h2>STROY MARKET</h2>
-
-   <div class="small">jamoasi nomidan</div>
-
+   <div class="small">xodimi</div>
    <div class="name">Karimov Ozodbek</div>
-
-   <div class="small">STROY MARKET xodimi</div>
   </div>
-
- </div>
-
- <div class="footer">
-  ✦ YANGI YIL — YANGI IMKONIYATLAR ✦
  </div>
 
 </div>
@@ -250,18 +225,11 @@ button:hover{transform:scale(1.07)}
 function openGift(){
  document.getElementById("message").style.display="block";
  document.getElementById("gift").style.display="none";
-
- for(let i=0;i<45;i++){
-  let s=document.createElement("div");
-  s.className="snow";
-  s.textContent=Math.random()>.5?"✨":"❄";
-  s.style.left=Math.random()*100+"vw";
-  s.style.fontSize=(12+Math.random()*20)+"px";
-  s.style.animationDuration=(3+Math.random()*5)+"s";
-  document.body.appendChild(s);
- }
+ window.scrollTo({
+  top:document.body.scrollHeight,
+  behavior:"smooth"
+ });
 }
-
 for(let i=0;i<45;i++){
  let s=document.createElement("div");
  s.className="snow";
@@ -273,6 +241,7 @@ for(let i=0;i<45;i++){
  document.body.appendChild(s);
 }
 </script>
-
 </body>
+</html>
+
 </html>
